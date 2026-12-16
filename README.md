@@ -12,6 +12,8 @@
 <ul>
 <li><a href="https://otter.ai/">Otter.ai</a></li>
  <p>Get an AI meeting assistant that records audio, writes notes, automatically captures slides, and generates summaries.</p>
+<li><a href="https://maxintel.org/penreader/">PenReader</a></li>
+ <p>Read handwriting from a video of the pen moving. Runs in your browser and is open source.</p>
 <li><a href="https://savesubs.com/">Savesubs</a></li>
  <p>Savesubs helps you convert edit and download subtitles from sites like youtube, viki, facebook, dailymotion and many other with ease.</p> 
  <li><a href="https://usespottr.com/">Spottr</a></li> 
